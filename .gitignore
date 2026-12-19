@@ -1,0 +1,10 @@
+# Build outputs
+/hello
+*.o
+*.out
+a.out
+
+# Test temporary files
+stdout.txt
+stderr.txt
+.test-*
